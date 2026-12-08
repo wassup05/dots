@@ -1,0 +1,5 @@
+-- vim.pack.add({ string.format("file://%s/Programming/Projects/fortran.nvim", vim.uv.os_homedir()) })
+--
+-- require("fortran").setup({
+--     server_opts = {args = {"--notify-init"}}
+-- })
