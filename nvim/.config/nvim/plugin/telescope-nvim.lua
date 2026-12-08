@@ -32,6 +32,8 @@ require("telescope").setup({
 -- load_extension, somewhere after setup function:
 require("telescope").load_extension("ui-select")
 
+vim.keymap.set("n", "<leader>t", ":Telescope<CR>")
+
 vim.keymap.set("n", "<leader>ff", ":Telescope find_files hidden=true<CR>")
 -- vim.keymap.set("n", "<leader>fa", ":Telescope find_files hidden=true<CR>")
 
