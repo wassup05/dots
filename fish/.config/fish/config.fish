@@ -73,5 +73,7 @@ if status is-interactive
     set PATH "$HOME/.ghcup/bin:$PATH"
     set EDITOR nvim
 
+    fzf --fish | source
+
     set fish_greeting ""
 end
