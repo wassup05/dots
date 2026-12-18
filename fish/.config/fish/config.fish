@@ -70,9 +70,14 @@ end
 
 if status is-interactive
     # Commands to run in interactive sessions can go here
+
+	# Add stuff to $PATH
     set PATH "$HOME/.ghcup/bin:$PATH"
+
+	# Add new environment variables
     set EDITOR nvim
 
+	# setup fzf keybinds
     fzf --fish | source
 
     set fish_greeting ""
